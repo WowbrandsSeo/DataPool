@@ -1,0 +1,5 @@
+auth/
+data/
+*.env
+__pycache__/
+datapool_env/
